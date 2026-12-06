@@ -6,6 +6,8 @@ Every hand-off between agents is validated with strict **Pydantic v2** schemas.
 
 **Stack:** CrewAI · Pydantic v2 · Streamlit · DuckDuckGo / Tavily / Serper · BeautifulSoup · Pandas · Groq
 
+🚀 **Live Interactive Demo:** https://lead-research-crew.streamlit.app/
+
 ---
 
 ## ✨ Features
@@ -72,3 +74,12 @@ tests/            Schema and export tests
 ## 🛣️ Roadmap
 
 CRM push (HubSpot / Airtable), email-finder integration, A/B subject variants, hierarchical manager agent.
+
+---
+
+
+## 👨‍💻 Author
+**Muhammad Touseef** — *Agentic AI & Automation Engineer*  
+🔗 [LinkedIn](https://www.linkedin.com/in/muhammad-touseeeef-ai/)
+🌐 [Portfolio](https://portfolio-ys1.pages.dev/)
+📧 mtouseefijazz@gmail.com
