@@ -51,7 +51,7 @@ copy .env.example .env          # macOS/Linux: cp .env.example .env  → add you
 streamlit run app.py
 ```
 
-Open http://localhost:8501 in your browser, click **Load 3 sample companies**, then **Run Crew**.
+Open [http://localhost:8501] in your browser, click **Load 3 sample companies**, then **Run Crew**.
 
 Run the tests: `pytest -q`
 
